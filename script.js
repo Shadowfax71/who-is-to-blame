@@ -64,7 +64,7 @@ function simulateFetch(isTinVirus) {
         avgDeaths: Math.floor(Math.random()*10)+7,
         cageAccuracy: Math.floor(Math.random()*20)+10,
         skillshotsMissed: Math.floor(Math.random()*101)+53333,
-        cannonMinionsMissed: Math.floor(Math.random()*101)+20000
+        cannonMinionsMissed: Math.floor(Math.random()*101)+27356
     });
     } else {
         const losses = Math.floor(Math.random()*150)+20;
