@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rift Performance Audit™</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <h1>Rift Performance Audit™</h1>
+      <p class="subtitle">LoL Competitive Intelligence & Compliance Portal</p>
+    </header>
+
+    <section class="input-section">
+      <input type="text" id="opggLink" placeholder="Paste OP.GG profile link or summoner name">
+      <button id="analyzeBtn">Initiate Full Account Audit</button>
+    </section>
+
+    <section class="status-panel">
+      <div id="statusLog"></div>
+    </section>
+
+    <section class="dashboard hidden" id="dashboard">
+
+      <div class="card">
+        <h3>Win Probability Model</h3>
+        <canvas id="winChart"></canvas>
+      </div>
+
+      <div class="card" id="veigarCard">
+        <h3>Event Horizon Accuracy Index</h3>
+        <canvas id="cageChart"></canvas>
+      </div>
+
+      <div class="card full">
+        <h3>Executive Liability Report</h3>
+        <div id="report"></div>
+        <button id="reportRiotBtn" class="hidden">Escalate Report to Riot Compliance</button>
+      </div>
+
+    </section>
+
+    <div id="breachLine"></div>
+
+    <div id="verdictModal">
+      <div id="verdictContent">
+        <h1 id="modalTitle"></h1>
+        <h2 id="modalSubtitle"></h2>
+        <button id="closeModal">Dismiss</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
